@@ -96,6 +96,16 @@ A hands-on computer vision project exploring gesture-based interaction.
 
 > Activity cards are provided by external services. If a card is temporarily unavailable, use the GitHub links above.
 
+## 🏆 GitHub Achievements
+
+<a href="https://github.com/Chaitanyajagan?tab=achievements">
+  <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw achievement" title="Quickdraw — closed an issue or pull request within five minutes" width="96">
+</a>
+
+**Quickdraw** — Earned by resolving and closing a GitHub issue within five minutes.
+
+[View my GitHub achievements](https://github.com/Chaitanyajagan?tab=achievements)
+
 ## 🌐 Let's Connect
 
 I'm interested in collaborating on projects that make AI more useful, approachable, and impactful.
