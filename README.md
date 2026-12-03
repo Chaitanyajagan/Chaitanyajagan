@@ -9,7 +9,7 @@
 
 [![Profile views](https://komarev.com/ghpvc/?username=Chaitanyajagan&label=Profile%20views&color=2563eb&style=flat)](https://github.com/Chaitanyajagan)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github)](https://github.com/Chaitanyajagan)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-2563eb?style=flat&logo=vercel&logoColor=white)](https://khasyapix.lovable.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-2563eb?style=flat&logo=vercel&logoColor=white)](https://chaitanya-ai-portfolio.lovable.app/)
 
 </div>
 
@@ -84,22 +84,24 @@ A hands-on computer vision project exploring gesture-based interaction.
 
 <div align="center">
 
-![GitHub profile stats](https://github-readme-stats.vercel.app/api?username=Chaitanyajagan&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub profile stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Chaitanyajagan&theme=tokyonight)
 
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Chaitanyajagan&layout=compact&theme=tokyonight&hide_border=true)
+![Languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Chaitanyajagan&theme=tokyonight)
 
 ![GitHub contribution streak](https://streak-stats.demolab.com?user=Chaitanyajagan&theme=tokyonight&hide_border=true)
 
 </div>
 
-> GitHub activity cards use third-party services and may sometimes be unavailable or show incomplete data.
+[View GitHub contributions](https://github.com/Chaitanyajagan#js-contribution-activity) · [Explore repositories and languages](https://github.com/Chaitanyajagan?tab=repositories)
+
+> Activity cards are provided by external services. If a card is temporarily unavailable, use the GitHub links above.
 
 ## 🌐 Let's Connect
 
 I'm interested in collaborating on projects that make AI more useful, approachable, and impactful.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Chaitanyajagan-181717?style=for-the-badge&logo=github)](https://github.com/Chaitanyajagan)
-[![Portfolio](https://img.shields.io/badge/Portfolio-KHASYAPIX-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://khasyapix.lovable.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chaitanya-ai-portfolio.lovable.app/)
 
 ---
 
