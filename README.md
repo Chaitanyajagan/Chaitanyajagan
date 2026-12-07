@@ -7,9 +7,9 @@
 
 **AI/ML enthusiast • Python developer • Builder of intelligent applications**
 
-[![Profile views](https://komarev.com/ghpvc/?username=Chaitanyajagan&label=Profile%20views&color=2563eb&style=flat)](https://github.com/Chaitanyajagan)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github)](https://github.com/Chaitanyajagan)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-2563eb?style=flat&logo=vercel&logoColor=white)](https://chaitanya-ai-portfolio.lovable.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chaitanyajagan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaitujagan)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chaitanya-ai-portfolio.lovable.app/)
 
 </div>
 
@@ -110,8 +110,9 @@ A hands-on computer vision project exploring gesture-based interaction.
 
 I'm interested in collaborating on projects that make AI more useful, approachable, and impactful.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Chaitanyajagan-181717?style=for-the-badge&logo=github)](https://github.com/Chaitanyajagan)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chaitanya-ai-portfolio.lovable.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chaitanyajagan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chaitujagan)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chaitanya-ai-portfolio.lovable.app/)
 
 ---
 
