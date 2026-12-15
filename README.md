@@ -111,7 +111,10 @@ A hands-on computer vision project exploring gesture-based interaction.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-OOP · Data Structures & Algorithms · asyncio · Exception Handling
+![OOP](https://img.shields.io/badge/OOP-475569?style=for-the-badge)
+![Data Structures & Algorithms](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-475569?style=for-the-badge)
+![asyncio](https://img.shields.io/badge/asyncio-475569?style=for-the-badge&logo=python&logoColor=white)
+![Exception Handling](https://img.shields.io/badge/Exception%20Handling-475569?style=for-the-badge)
 
 **Generative AI, LLMs & Agentic AI**
 
@@ -122,9 +125,24 @@ OOP · Data Structures & Algorithms · asyncio · Exception Handling
 ![Chroma](https://img.shields.io/badge/Chroma-7950F2?style=for-the-badge)
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-Semantic chunking · Embeddings · Vector search · Reranking · Prompt engineering · Structured outputs · LLM evaluation (faithfulness, relevance, groundedness)
+![Semantic chunking](https://img.shields.io/badge/Semantic%20chunking-146B65?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Embeddings-146B65?style=for-the-badge)
+![Vector search](https://img.shields.io/badge/Vector%20search-146B65?style=for-the-badge)
+![Reranking](https://img.shields.io/badge/Reranking-146B65?style=for-the-badge)
+![Prompt engineering](https://img.shields.io/badge/Prompt%20engineering-146B65?style=for-the-badge)
+![Structured outputs](https://img.shields.io/badge/Structured%20outputs-146B65?style=for-the-badge)
+![LLM evaluation](https://img.shields.io/badge/LLM%20evaluation-146B65?style=for-the-badge)
+![Faithfulness](https://img.shields.io/badge/Faithfulness-146B65?style=for-the-badge)
+![Relevance](https://img.shields.io/badge/Relevance-146B65?style=for-the-badge)
+![Groundedness](https://img.shields.io/badge/Groundedness-146B65?style=for-the-badge)
 
-State machines · ReAct · Tool/function calling · Dynamic routing · Memory management · Guardrails · Human-in-the-loop checkpoints
+![State machines](https://img.shields.io/badge/State%20machines-146B65?style=for-the-badge)
+![ReAct](https://img.shields.io/badge/ReAct-146B65?style=for-the-badge)
+![Tool/function calling](https://img.shields.io/badge/Tool%2Ffunction%20calling-146B65?style=for-the-badge)
+![Dynamic routing](https://img.shields.io/badge/Dynamic%20routing-146B65?style=for-the-badge)
+![Memory management](https://img.shields.io/badge/Memory%20management-146B65?style=for-the-badge)
+![Guardrails](https://img.shields.io/badge/Guardrails-146B65?style=for-the-badge)
+![Human-in-the-loop checkpoints](https://img.shields.io/badge/Human--in--the--loop%20checkpoints-146B65?style=for-the-badge)
 
 **Data science, ML & computer vision**
 
@@ -135,7 +153,13 @@ State machines · ReAct · Tool/function calling · Dynamic routing · Memory ma
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-Feature engineering · Classification · Regression · Clustering · Time-series forecasting · Baseline benchmarking · EDA
+![Feature engineering](https://img.shields.io/badge/Feature%20engineering-6D28D9?style=for-the-badge)
+![Classification](https://img.shields.io/badge/Classification-6D28D9?style=for-the-badge)
+![Regression](https://img.shields.io/badge/Regression-6D28D9?style=for-the-badge)
+![Clustering](https://img.shields.io/badge/Clustering-6D28D9?style=for-the-badge)
+![Time-series forecasting](https://img.shields.io/badge/Time--series%20forecasting-6D28D9?style=for-the-badge)
+![Baseline benchmarking](https://img.shields.io/badge/Baseline%20benchmarking-6D28D9?style=for-the-badge)
+![EDA](https://img.shields.io/badge/EDA-6D28D9?style=for-the-badge)
 
 **Engineering, APIs & DevOps**
 
@@ -149,13 +173,27 @@ Feature engineering · Classification · Regression · Clustering · Time-series
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-REST APIs · MLflow concepts · CI/CD basics
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0369A1?style=for-the-badge&logo=fastapi&logoColor=white)
+![MLflow concepts](https://img.shields.io/badge/MLflow%20concepts-0369A1?style=for-the-badge&logo=mlflow&logoColor=white)
+![CI/CD basics](https://img.shields.io/badge/CI%2FCD%20basics-0369A1?style=for-the-badge&logo=githubactions&logoColor=white)
 
 **Data integration & quality practices**
 
-CSV · Excel · JSON · Relational databases · PDF/Markdown parsing · API payloads · Metadata management · Data validation
+![CSV](https://img.shields.io/badge/CSV-9A3412?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-9A3412?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-9A3412?style=for-the-badge&logo=json&logoColor=white)
+![Relational databases](https://img.shields.io/badge/Relational%20databases-9A3412?style=for-the-badge&logo=postgresql&logoColor=white)
+![PDF/Markdown parsing](https://img.shields.io/badge/PDF%2FMarkdown%20parsing-9A3412?style=for-the-badge&logo=markdown&logoColor=white)
+![API payloads](https://img.shields.io/badge/API%20payloads-9A3412?style=for-the-badge)
+![Metadata management](https://img.shields.io/badge/Metadata%20management-9A3412?style=for-the-badge)
+![Data validation](https://img.shields.io/badge/Data%20validation-9A3412?style=for-the-badge)
 
-Unit testing · Trace analysis · Prompt testing · Error analysis · Experiment tracking · Technical documentation
+![Unit testing](https://img.shields.io/badge/Unit%20testing-9A3412?style=for-the-badge&logo=pytest&logoColor=white)
+![Trace analysis](https://img.shields.io/badge/Trace%20analysis-9A3412?style=for-the-badge)
+![Prompt testing](https://img.shields.io/badge/Prompt%20testing-9A3412?style=for-the-badge)
+![Error analysis](https://img.shields.io/badge/Error%20analysis-9A3412?style=for-the-badge)
+![Experiment tracking](https://img.shields.io/badge/Experiment%20tracking-9A3412?style=for-the-badge)
+![Technical documentation](https://img.shields.io/badge/Technical%20documentation-9A3412?style=for-the-badge)
 
 ## 🎓 Education
 
