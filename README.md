@@ -197,15 +197,24 @@ A hands-on computer vision project exploring gesture-based interaction.
 
 ## 🎓 Education
 
-**B.Tech — Computer Science and Engineering (Artificial Intelligence & Machine Learning)**  
-Raghu Engineering College · Visakhapatnam, Andhra Pradesh · 2026
+![B.Tech](https://img.shields.io/badge/B.Tech-2563EB?style=for-the-badge) ![Computer Science and Engineering](https://img.shields.io/badge/Computer%20Science%20and%20Engineering-334155?style=for-the-badge)
+![Artificial Intelligence & Machine Learning](https://img.shields.io/badge/Artificial%20Intelligence%20%26%20Machine%20Learning-146B65?style=for-the-badge)
+![Raghu Engineering College](https://img.shields.io/badge/Raghu%20Engineering%20College-475569?style=for-the-badge) ![Graduation 2026](https://img.shields.io/badge/Graduation%202026-0F766E?style=for-the-badge)
+![Visakhapatnam, Andhra Pradesh](https://img.shields.io/badge/Visakhapatnam%2C%20Andhra%20Pradesh-475569?style=for-the-badge)
 
 ## 📜 Certifications & Training
 
-| Certification / Training | Year | Credential ID |
-| --- | --- | --- |
-| Convolve 4.0 — A Pan-IIT AI/ML Hackathon | 2026 | `23656a67-39c9-4ce7-89ba-a547e288f7fc` |
-| Practice Python Certification — CodeChef | 2025 | `5bcbe98` |
+### Convolve 4.0
+
+![Convolve 4.0](https://img.shields.io/badge/Convolve%204.0-6D28D9?style=for-the-badge) ![Pan-IIT AI/ML Hackathon](https://img.shields.io/badge/Pan--IIT%20AI%2FML%20Hackathon-4338CA?style=for-the-badge) ![2026](https://img.shields.io/badge/2026-0F766E?style=for-the-badge)
+
+![Credential: 23656a67-39c9-4ce7-89ba-a547e288f7fc](https://img.shields.io/badge/Credential%3A%2023656a67--39c9--4ce7--89ba--a547e288f7fc-475569?style=for-the-badge)
+
+### Practice Python Certification — CodeChef
+
+![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white) ![Practice Python Certification](https://img.shields.io/badge/Practice%20Python%20Certification-3776AB?style=for-the-badge&logo=python&logoColor=white) ![2025](https://img.shields.io/badge/2025-0F766E?style=for-the-badge)
+
+![Credential: 5bcbe98](https://img.shields.io/badge/Credential%3A%205bcbe98-475569?style=for-the-badge)
 
 ## 🌍 Additional Information
 
