@@ -5,7 +5,7 @@
 
 ### Hey there! I'm Chaitanya 👋
 
-**AI/ML enthusiast • Python developer • Builder of intelligent applications**
+**AI/ML Engineer • Python developer**
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chaitanyajagan)
 [![LinkedIn](assets/linkedin-badge.svg)](https://www.linkedin.com/in/chaitanyajagan/)
