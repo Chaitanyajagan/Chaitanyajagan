@@ -15,64 +15,44 @@
 
 ## 👨‍💻 About Me
 
-I'm **Pusarla Chaitanya Jagan**, a Generative AI and Agentic AI Engineer based in Bengaluru, India, with **1.5 years of hands-on experience** (July 2025 – December 2026). I develop production Python systems, retrieval-augmented generation (RAG) pipelines, autonomous tool-using agents, and reproducible machine learning workflows.
+I'm **Pusarla Chaitanya Jagan**, a B.Tech Computer Science and Engineering (AI & ML) graduate based in Bengaluru, India. I build practical AI applications spanning Generative AI, Agentic AI, machine learning, computer vision, and Python development.
 
-- 🔭 **What I build:** Grounded RAG assistants, stateful AI agents, robust APIs, and ML applications.
-- 🧠 **Focus:** LLM orchestration, retrieval and reranking, structured outputs, evaluation, and reliable deployment.
-- 🎯 **Engineering goal:** Build reliable, high-performance AI systems with evidence-based responses, robust error handling, and measurable quality.
-- 🤝 **Open to:** Applied AI, Generative AI, and Agentic AI engineering opportunities and open-source collaborations.
-
-## 💼 Professional Experience
-
-### Junior Generative AI and Machine Learning Engineer
-**Infibyte Systems Pvt Ltd · Bengaluru, Karnataka**  
-**July 2025 – December 2026 | 1.5 years**
-
-- Developed modular Python components for ingestion, normalization, inference, automated evaluation, API integration, and batch processing.
-- Engineered RAG workflows with semantic chunking, embeddings, vector indexing, metadata filters, cross-encoder reranking, and citation enforcement.
-- Built LangGraph agents with multi-step decomposition, dynamic tool selection, cyclic states, Pydantic validation, and retries.
-- Integrated REST APIs, PostgreSQL, and file-based knowledge sources with input validation, logging, exception handling, and centralized configuration.
-- Developed reproducible classification, regression, clustering, and forecasting baselines; conducted EDA, feature profiling, and data quality audits.
-- Evaluated model and LLM outputs for relevance, groundedness, faithfulness, safety, class imbalance, and leakage; used trace analysis to reduce hallucinations and failure patterns.
-- Wrote pytest unit tests, maintained Git version control, and documented setup and debugging evidence.
-- Collaborated with analysts and engineers on requirements, tools, API contracts, and acceptance benchmarks.
-- Implemented experiment tracking and prompt versioning; participated in peer reviews emphasizing reusable code, validation, and asynchronous I/O.
-- Supported Docker packaging and cloud deployment through Dockerfiles, dependency manifests, health checks, configuration, and runbooks.
-
-## 🧠 Professional AI Projects
-
-### Enterprise Knowledge Assistant — Advanced RAG Pipeline
-**Generative AI and ML Developer | July 2025 – February 2026 (8 months)**
-
-Developed an enterprise knowledge assistant for querying policy, compliance, and process documents with source-verified answers.
-
-- Built document loading, layout-aware cleaning, metadata-aware chunking, embedding, dense indexing, and hybrid retrieval pipelines.
-- Configured FAISS and PostgreSQL metadata filtering across **50,000+ document chunks**.
-- Designed evidence-based prompts with page-level citations, confidence annotations, and defensive handling of unsupported queries.
-- Integrated cross-encoder reranking, improving relevant passage selection by **35%**.
-- Validated missing context, duplicate entries, empty files, unsupported queries, and low-similarity retrieval results.
-- Created evaluation datasets for retrieval coverage, recall, and answer faithfulness; analyzed traces to identify failures.
-- Exposed asynchronous FastAPI endpoints with rate limiting and configuration management.
-
-**Stack:** Python · FastAPI · LangChain · Sentence-Transformers · FAISS · PostgreSQL · Pydantic · Docker
-
-### Autonomous Agentic Research & Workflow System
-**Generative AI and ML Developer | March 2026 – December 2026 (10 months)**
-
-Architected a stateful LangGraph workflow for complex research queries, multi-source evidence gathering, structured reports, and human review.
-
-- Defined graph states for query decomposition, tool execution, evidence verification, synthesis, and conditional human-in-the-loop review.
-- Implemented typed web search, SQL, and document retrieval tools with Pydantic schemas, timeouts, and bounded exponential retries.
-- Integrated PostgreSQL persistence and checkpointing for state inspection, debugging, and pause-and-resume workflows.
-- Validated malformed or incomplete tool outputs, preserved citations, prevented redundant calls, and routed ambiguity to human review.
-- Delivered streaming trace progress and structured JSON/Markdown responses through FastAPI.
-- Tested tool downtime, rate limits, invalid inputs, and conflicting evidence.
-
-**Stack:** Python · LangGraph · Pydantic · REST APIs · Tool Calling · OpenAI/LLMs · PostgreSQL
-
-> Professional project summaries describe my experience; source code is not linked here.
+- 🔭 **What I build:** AI assistants, intelligent automation, LLM-powered applications, and computer vision solutions.
+- 🧠 **Focus:** LangGraph, LangChain, RAG, tool calling, structured outputs, model evaluation, and full-stack AI development.
+- 🎯 **Goal:** Turn ideas into useful, reliable AI applications.
+- 🤝 **Open to:** Applied AI, Generative AI, Agentic AI and ML opportunities, collaborations, and open-source contributions.
 
 ## 🚀 Featured GitHub Projects
+
+### 🎙️ [Coach.AI — Pro Interview Coach](https://github.com/Chaitanyajagan/coach.ai)
+
+A team-built AI interview preparation platform that evaluates resumes against job descriptions and conducts voice-interactive technical interviews.
+
+- ATS match scoring and targeted keyword recommendations.
+- Personalized interview questions, speech-to-text and text-to-speech interaction.
+- Graphical performance feedback, interview transcripts, history tracking, and OCR-assisted resume parsing.
+
+**Stack:** Python · Streamlit · LangChain · Google Gemini · SQLite · OCR
+
+### 🧬 [AIVOA.AI — AI-First Healthcare CRM](https://github.com/Chaitanyajagan/AIVOA.AI.)
+
+A full-stack conversational CRM prototype for logging healthcare professional interactions through structured forms or natural-language input.
+
+- Stateful LangGraph agent extracts entities, maps healthcare professionals and samples to database records, and analyzes sentiment.
+- Synchronizes agent-extracted information with the active React form.
+- Supports structured interaction history and inventory-aware workflows.
+
+**Stack:** React · Redux Toolkit · Python · FastAPI · LangGraph · Groq · SQLite · SQLAlchemy
+
+### 📊 [Project Health Reporting Agent](https://github.com/Chaitanyajagan/Project-Health-Reporting-Agent)
+
+An automated project intelligence system that converts Excel project plans into weekly health reports, executive presentations, and interactive dashboards.
+
+- Evaluates schedule slippage, milestones, blockers, budget proxies, and remarks using red/amber/green status scoring.
+- Offers offline deterministic reporting and optional Gemini-enhanced narratives.
+- Generates executive PowerPoint decks and portfolio health visualizations.
+
+**Stack:** Python · Flask · pandas · openpyxl · python-pptx · Google Gemini · Chart.js
 
 ### 🌿 [KHASYAPIX — Plant Disease Detection](https://github.com/Chaitanyajagan/Plant-Disease-Detection-System-for-Sustainable-Agriculture)
 An AI-powered application that analyzes plant leaf images to identify diseases, designed to make crop-health insights more accessible to farmers and agricultural professionals. Its repository describes **38 supported plant diseases** and a **Streamlit-based interface**.
