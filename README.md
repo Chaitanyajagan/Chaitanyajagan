@@ -182,7 +182,23 @@ A hands-on computer vision project exploring gesture-based interaction.
 ![Raghu Engineering College](https://img.shields.io/badge/Raghu%20Engineering%20College-475569?style=for-the-badge) ![Graduation 2026](https://img.shields.io/badge/Graduation%202026-0F766E?style=for-the-badge)
 ![Visakhapatnam, Andhra Pradesh](https://img.shields.io/badge/Visakhapatnam%2C%20Andhra%20Pradesh-475569?style=for-the-badge)
 
-## 📜 Certifications & Training
+## 📜 Licenses & Certifications
+
+### Google Cloud — Skill Badges
+
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Generative AI](https://img.shields.io/badge/Generative%20AI-146B65?style=for-the-badge) ![Cloud Infrastructure](https://img.shields.io/badge/Cloud%20Infrastructure-334155?style=for-the-badge)
+
+![Develop GenAI Apps with Gemini and Streamlit Skill Badge](https://img.shields.io/badge/Develop%20GenAI%20Apps%20with%20Gemini%20and%20Streamlit%20Skill%20Badge-146B65?style=for-the-badge&logo=googlecloud&logoColor=white) ![Sep 2024](https://img.shields.io/badge/Sep%202024-475569?style=for-the-badge)
+
+![Get Started with API Gateway Skill Badge](https://img.shields.io/badge/Get%20Started%20with%20API%20Gateway%20Skill%20Badge-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Nov 2024](https://img.shields.io/badge/Nov%202024-475569?style=for-the-badge)
+
+![Get Started with Pub/Sub Skill Badge](https://img.shields.io/badge/Get%20Started%20with%20Pub%2FSub%20Skill%20Badge-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Nov 2024](https://img.shields.io/badge/Nov%202024-475569?style=for-the-badge)
+
+![Get Started with Cloud Storage Skill Badge](https://img.shields.io/badge/Get%20Started%20with%20Cloud%20Storage%20Skill%20Badge-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Oct 2024](https://img.shields.io/badge/Oct%202024-475569?style=for-the-badge)
+
+![The Basics of Google Cloud Compute Skill Badge](https://img.shields.io/badge/The%20Basics%20of%20Google%20Cloud%20Compute%20Skill%20Badge-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Oct 2024](https://img.shields.io/badge/Oct%202024-475569?style=for-the-badge)
+
+[View licenses and certifications on LinkedIn](https://www.linkedin.com/in/chaitanyajagan/)
 
 ### Convolve 4.0
 
